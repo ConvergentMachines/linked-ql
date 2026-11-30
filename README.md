@@ -94,6 +94,9 @@ https://github.com/user-attachments/assets/402c2918-36f1-4785-97ec-0bacc4ab179e
 > [!IMPORTANT]
 > LinkedQL is in active development. The core query model and interfaces are stabilizing and backed by 1,200+ tests. MySQL/MariaDB live query support is still in progress. Feedback, issues, and PRs are welcome — see [Contributing](https://github.com/linked-db/linked-ql#-contributing); see [Issues](https://github.com/linked-db/linked-ql/issues).
 
+> [!IMPORTANT]
+> 🚀 **LinkedQL is transitioning from "@linked-db/linked-ql" to "@convergentmachines/linked-ql" on github, and to "@cvgt/linked-ql" on npm. Also, FlashQL is transitioning to a standalone embeddable database as LinkedDB: "@convergentmachines/linked-db" on github, "@cvgt/linked-db" on npm.**
+
 ---
 
 ## Installation & Overview
